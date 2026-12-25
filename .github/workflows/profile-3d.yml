@@ -21,6 +21,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          # layellie.dev colours
+          SETTING_JSON: ./.github/profile-3d-settings.json
 
       - name: Commit and push
         run: |

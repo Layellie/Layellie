@@ -1,240 +1,149 @@
-<!-- ===================== HERO ===================== -->
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/layellie-control-center-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/layellie-control-center-light.svg" />
-  <img width="100%" src="./assets/layellie-control-center-light.svg" alt="Layellie Control Center, Full-Stack Developer" />
-</picture>
-
-<br/>
-
-<sub><samp>CONTROL CENTER // NETWORK STATUS</samp></sub>
-
-<br/>
-<br/>
-
-<a href="https://github.com/Layellie?tab=followers">
-  <img height="28" src="https://img.shields.io/github/followers/Layellie?label=FOLLOWERS&style=for-the-badge&labelColor=07121B&color=0891B2&logo=github&logoColor=white" alt="Followers" />
+<a href="https://layellie.dev/en/">
+  <img width="100%" src="./assets/hero.gif" alt="LAYE77IE. Samet Kaşmer, Full-Stack Developer and Systems Engineer. An ASCII planet turns next to the name." />
 </a>
 
-</div>
-
+<br/>
 <br/>
 
-<!-- ===================== MODULE 01: IDENTITY ===================== -->
-<img width="100%" src="./assets/module-01-identity.svg" alt="Module 01: Identity Module" />
+Hi, I'm Samet, a developer from Türkiye. I care about software that runs fast and in tune with the hardware.
 
-<br/>
+I write Windows tools in C# and C++: one sets the system timer to 0.5 ms and clears standby RAM, one is a clipboard manager that can read text in images, one reminds you to rest your eyes. On the web I work with React and Node.js. I graduated in Computer Programming, now study Management Information Systems, and work part-time as an SEO & Web Developer at Admongrel.
 
-> _I build Windows tools and web interfaces, mostly in C#, C++ and React._
+[![layellie.dev](https://img.shields.io/badge/layellie.dev-d6ff3f?style=for-the-badge)](https://layellie.dev/en/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-101013?style=for-the-badge)](https://www.linkedin.com/in/samet-ka%C5%9Fmer-0118b13b1/)
+[![Followers](https://img.shields.io/github/followers/Layellie?label=Followers&style=for-the-badge&labelColor=101013&color=232328)](https://github.com/Layellie?tab=followers)
 
-Hi, I'm Samet (Layellie) from Türkiye. I graduated in Computer Programming and I'm now studying Management Information Systems. My desktop software is mostly C# and C++: a RAM purge tool that sets the Windows timer resolution to 0.5 ms, a clipboard manager with OCR, and a Qt eye-break reminder. On the web side I work with React, TypeScript and Tailwind CSS. I also wrote a terminal app for learning C++ with 2,908 questions and a generator that doesn't repeat itself.
-
-<br/>
-
-<!-- ===================== MODULE 02: RUNTIME ===================== -->
-<img width="100%" src="./assets/module-02-runtime.svg" alt="Module 02: Runtime Matrix" />
-
-<br/>
-
-<div align="center">
-
-<table>
-<tr>
-<td><samp>01 // LANGUAGES</samp></td>
-<td><img src="https://skillicons.dev/icons?i=cs,cpp,dart,js,ts,html,css" alt="Languages: C#, C++, Dart, JavaScript, TypeScript, HTML and CSS" /></td>
-</tr>
-<tr>
-<td><samp>02 // FRAMEWORKS</samp></td>
-<td><img src="https://skillicons.dev/icons?i=dotnet,qt,flutter,react,tailwind,vite" alt="Frameworks: .NET, Qt, Flutter, React, Tailwind CSS and Vite" /></td>
-</tr>
-<tr>
-<td><samp>03 // TOOLCHAIN</samp></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,androidstudio,obsidian,windows" alt="Tools and platforms" /></td>
-</tr>
-<tr>
-<td><samp>04 // AI WORKFLOW</samp></td>
-<td valign="middle">
-  <a href="https://claude.com/claude-code"><img height="28" src="https://img.shields.io/badge/CLAUDE_CODE-ACTIVE-D97757?style=for-the-badge&labelColor=07121B&logo=claude&logoColor=white" alt="Claude Code" /></a>
-  &nbsp;<img height="28" src="https://img.shields.io/badge/ANTIGRAVITY-ACTIVE-0E7490?style=for-the-badge&labelColor=07121B" alt="Antigravity" />
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<!-- ===================== MODULE 03: SYSTEMS ===================== -->
-<img width="100%" src="./assets/module-03-systems.svg" alt="Module 03: Deployed Systems" />
-
-<br/>
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<sub><samp>SYS-01 // MEMORY &amp; TIMER CONTROL // STABLE</samp></sub>
+### [StandbyAndTimer](https://github.com/Layellie/StandbyAndTimer)
 
-### ⏱️ [StandbyAndTimer](https://github.com/Layellie/StandbyAndTimer)
+Locks the Windows timer resolution from 15.6 ms to **0.5 ms** and clears standby RAM on demand or by threshold, to cut frame stutters.
 
-Advanced **RAM purge** and **0.5 ms system timer-resolution** tool for Windows.
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-[![Stars](https://img.shields.io/github/stars/Layellie/StandbyAndTimer?style=flat-square&color=0891B2)](https://github.com/Layellie/StandbyAndTimer/stargazers)
-[![Release](https://img.shields.io/github/v/release/Layellie/StandbyAndTimer?style=flat-square&color=0D9488&label=release)](https://github.com/Layellie/StandbyAndTimer/releases)
+![C#](https://img.shields.io/badge/C%23-232328?style=flat-square)
+![WPF](https://img.shields.io/badge/WPF-232328?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/Layellie/StandbyAndTimer?style=flat-square&label=stars&labelColor=101013&color=232328)](https://github.com/Layellie/StandbyAndTimer/stargazers)
+[![Release](https://img.shields.io/github/v/release/Layellie/StandbyAndTimer?style=flat-square&label=release&labelColor=101013&color=d6ff3f)](https://github.com/Layellie/StandbyAndTimer/releases)
 
 </td>
 <td width="50%" valign="top">
 
-<sub><samp>SYS-02 // HYBRID CLIPBOARD // STABLE</samp></sub>
+### [AIO-Hybrid-Clipboard](https://github.com/Layellie/AIO-Hybrid-Clipboard)
 
-### 📋 [AIO-Hybrid-Clipboard](https://github.com/Layellie/AIO-Hybrid-Clipboard)
+Clipboard manager that finds screenshots by the **text inside them**: a C# interface on top of a native C++20 OCR engine.
 
-Blazing-fast hybrid clipboard manager with built-in **OCR** and reverse image text search.
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-[![Stars](https://img.shields.io/github/stars/Layellie/AIO-Hybrid-Clipboard?style=flat-square&color=0891B2)](https://github.com/Layellie/AIO-Hybrid-Clipboard/stargazers)
-[![Release](https://img.shields.io/github/v/release/Layellie/AIO-Hybrid-Clipboard?style=flat-square&color=0D9488&label=release)](https://github.com/Layellie/AIO-Hybrid-Clipboard/releases)
+![C#](https://img.shields.io/badge/C%23-232328?style=flat-square)
+![C++20](https://img.shields.io/badge/C%2B%2B20-232328?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/Layellie/AIO-Hybrid-Clipboard?style=flat-square&label=stars&labelColor=101013&color=232328)](https://github.com/Layellie/AIO-Hybrid-Clipboard/stargazers)
+[![Release](https://img.shields.io/github/v/release/Layellie/AIO-Hybrid-Clipboard?style=flat-square&label=release&labelColor=101013&color=d6ff3f)](https://github.com/Layellie/AIO-Hybrid-Clipboard/releases)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub><samp>SYS-03 // EYE CARE SERVICE // STABLE</samp></sub>
+### [EyeHealth](https://github.com/Layellie/EyeHealth)
 
-### 👁️ [EyeHealth](https://github.com/Layellie/EyeHealth)
+Native eye-break reminder for Windows with the **20-20-20 rule**. It waits while you are in a game, a video or a presentation.
 
-Minimalist native eye-care reminder for Windows with the **20-20-20 rule**, fullscreen-aware breaks and English/Turkish UI.
-
-![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-6.8-41CD52?style=flat-square&logo=qt&logoColor=white)
-[![Stars](https://img.shields.io/github/stars/Layellie/EyeHealth?style=flat-square&color=0891B2)](https://github.com/Layellie/EyeHealth/stargazers)
-[![Release](https://img.shields.io/github/v/release/Layellie/EyeHealth?style=flat-square&color=0D9488&label=release)](https://github.com/Layellie/EyeHealth/releases)
+![C++20](https://img.shields.io/badge/C%2B%2B20-232328?style=flat-square)
+![Qt 6.8](https://img.shields.io/badge/Qt%206.8-232328?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/Layellie/EyeHealth?style=flat-square&label=stars&labelColor=101013&color=232328)](https://github.com/Layellie/EyeHealth/stargazers)
+[![Release](https://img.shields.io/github/v/release/Layellie/EyeHealth?style=flat-square&label=release&labelColor=101013&color=d6ff3f)](https://github.com/Layellie/EyeHealth/releases)
 
 </td>
 <td width="50%" valign="top">
 
-<sub><samp>SYS-04 // WEB INTERFACE // DEPLOYED</samp></sub>
+### [layellie.dev](https://github.com/Layellie/Layellie.github.io)
 
-### 🌐 [Portfolio: layellie.github.io](https://layellie.github.io/)
+My portfolio: a **3D laptop** you can step inside, with a terminal, games and this planet as its screensaver.
 
-Personal portfolio built with **React, Vite, Tailwind CSS** and **Framer Motion**.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-[![Live](https://img.shields.io/badge/LIVE-OPEN-0891B2?style=flat-square&logo=googlechrome&logoColor=white)](https://layellie.github.io/)
+![React](https://img.shields.io/badge/React-232328?style=flat-square)
+![three.js](https://img.shields.io/badge/three.js-232328?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/Layellie/Layellie.github.io?style=flat-square&label=stars&labelColor=101013&color=232328)](https://github.com/Layellie/Layellie.github.io/stargazers)
+[![Open the site](https://img.shields.io/badge/open%20the%20site-d6ff3f?style=flat-square)](https://layellie.dev/en/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub><samp>SYS-05 // C++ LEARNING CONSOLE // ACTIVE</samp></sub>
+### [CppMaster Console](https://github.com/Layellie/cppmaster-console)
 
-### 🧠 [CppMaster Console](https://github.com/Layellie/cppmaster-console)
+Learn C++20 in the terminal: 100 topics, **2,908 hand-written questions**, exams and a generator that does not repeat itself.
 
-Terminal-based **C++20 learning application** with a 100-topic curriculum, 2,908 hand-written questions, adaptive difficulty, exams and a non-repeating dynamic question generator.
-
-![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-3.20%2B-064F8C?style=flat-square&logo=cmake&logoColor=white)
-[![CI](https://img.shields.io/github/actions/workflow/status/Layellie/cppmaster-console/ci.yml?branch=master&style=flat-square&label=build&color=0D9488)](https://github.com/Layellie/cppmaster-console/actions/workflows/ci.yml)
-[![Stars](https://img.shields.io/github/stars/Layellie/cppmaster-console?style=flat-square&color=0891B2)](https://github.com/Layellie/cppmaster-console/stargazers)
-[![Release](https://img.shields.io/github/v/release/Layellie/cppmaster-console?style=flat-square&color=0D9488&label=release)](https://github.com/Layellie/cppmaster-console/releases)
+![C++20](https://img.shields.io/badge/C%2B%2B20-232328?style=flat-square)
+[![Build](https://img.shields.io/github/actions/workflow/status/Layellie/cppmaster-console/ci.yml?branch=master&style=flat-square&label=build&labelColor=101013)](https://github.com/Layellie/cppmaster-console/actions/workflows/ci.yml)
+[![Stars](https://img.shields.io/github/stars/Layellie/cppmaster-console?style=flat-square&label=stars&labelColor=101013&color=232328)](https://github.com/Layellie/cppmaster-console/stargazers)
+[![Release](https://img.shields.io/github/v/release/Layellie/cppmaster-console?style=flat-square&label=release&labelColor=101013&color=d6ff3f)](https://github.com/Layellie/cppmaster-console/releases)
 
 </td>
 <td width="50%" valign="top">
 
-<sub><samp>SYS-06 // TASK &amp; ACTIVITY TRACKER // ACTIVE</samp></sub>
+### [CALABATICA](https://github.com/Layellie/calabatica-todo-list)
 
-### ✅ [CALABATICA](https://github.com/Layellie/calabatica-todo-list)
+To-do list and activity tracker for Windows with natural-language quick add, a **focus timer**, habit streaks and a 30-day chart.
 
-Neon HUD-style **to-do list and activity tracker** for Windows with natural-language quick add, **focus timer**, habit streaks and a 30-day activity chart.
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-[![CI](https://img.shields.io/github/actions/workflow/status/Layellie/calabatica-todo-list/ci.yml?branch=main&style=flat-square&label=build&color=0D9488)](https://github.com/Layellie/calabatica-todo-list/actions/workflows/ci.yml)
-[![Stars](https://img.shields.io/github/stars/Layellie/calabatica-todo-list?style=flat-square&color=0891B2)](https://github.com/Layellie/calabatica-todo-list/stargazers)
-[![Release](https://img.shields.io/github/v/release/Layellie/calabatica-todo-list?style=flat-square&color=0D9488&label=release)](https://github.com/Layellie/calabatica-todo-list/releases)
+![C#](https://img.shields.io/badge/C%23-232328?style=flat-square)
+![.NET 10](https://img.shields.io/badge/.NET%2010-232328?style=flat-square)
+[![Build](https://img.shields.io/github/actions/workflow/status/Layellie/calabatica-todo-list/ci.yml?branch=main&style=flat-square&label=build&labelColor=101013)](https://github.com/Layellie/calabatica-todo-list/actions/workflows/ci.yml)
+[![Stars](https://img.shields.io/github/stars/Layellie/calabatica-todo-list?style=flat-square&label=stars&labelColor=101013&color=232328)](https://github.com/Layellie/calabatica-todo-list/stargazers)
+[![Release](https://img.shields.io/github/v/release/Layellie/calabatica-todo-list?style=flat-square&label=release&labelColor=101013&color=d6ff3f)](https://github.com/Layellie/calabatica-todo-list/releases)
 
 </td>
 </tr>
 </table>
 
-<br/>
+## Tools I use
 
-<!-- ===================== MODULE 04: TELEMETRY ===================== -->
-<img width="100%" src="./assets/module-04-telemetry.svg" alt="Module 04: System Telemetry" />
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td><img height="40" src="https://skillicons.dev/icons?i=cs,cpp,dart,js,ts,html,css" alt="C#, C++, Dart, JavaScript, TypeScript, HTML and CSS" /></td>
+</tr>
+<tr>
+<td><b>Frameworks</b></td>
+<td><img height="40" src="https://skillicons.dev/icons?i=dotnet,qt,flutter,react,nodejs,tailwind,threejs,vite" alt=".NET, Qt, Flutter, React, Node.js, Tailwind CSS, three.js and Vite" /></td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img height="40" src="https://skillicons.dev/icons?i=git,github,workers,docker,visualstudio,vscode,androidstudio,obsidian,windows" alt="Git, GitHub, Cloudflare Workers, Docker, Visual Studio, VS Code, Android Studio, Obsidian and Windows" /></td>
+</tr>
+<tr>
+<td><b>AI</b></td>
+<td><a href="https://claude.com/claude-code">Claude Code</a>, Antigravity</td>
+</tr>
+</table>
 
-<br/>
+## Activity
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Layellie/Layellie/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Layellie/Layellie/output/github-snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/Layellie/Layellie/output/github-snake-dark.svg" alt="Contribution snake animation" />
-</picture>
-
-<br/>
-<br/>
-
-<sub><samp>EXTENDED METRICS FEED // AUTOMATIC REFRESH</samp></sub>
-
-<br/>
-<br/>
-
-<img src="./github-metrics.svg" alt="Extended GitHub metrics panel" />
-
-</div>
-
-<br/>
-
-<!-- ===================== MODULE 05: TERRAIN ===================== -->
-<img width="100%" src="./assets/module-05-terrain.svg" alt="Module 05: Contribution Terrain" />
-
-<br/>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" />
+  <img width="100%" src="https://raw.githubusercontent.com/Layellie/Layellie/output/github-snake.svg" alt="A snake eats the cells of my contribution calendar" />
 </picture>
 
 </div>
 
 <br/>
+<br/>
 
-<!-- ===================== MODULE 06: UPLINKS ===================== -->
-<img width="100%" src="./assets/module-06-uplinks.svg" alt="Module 06: Communication Uplinks" />
+<img width="100%" src="./profile-3d-contrib/profile-lime.svg" alt="My contributions of the last year as a 3D calendar, with languages and activity types" />
 
+<br/>
 <br/>
 
 <div align="center">
-
-<sub><samp>SELECT A COMMUNICATION CHANNEL</samp></sub>
-
-<br/>
-<br/>
-
-<a href="https://layellie.github.io/">
-  <img height="30" src="https://img.shields.io/badge/PORTFOLIO-OPEN%20CHANNEL-0891B2?style=for-the-badge&labelColor=07121B&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/samet-ka%C5%9Fmer-0118b13b1/">
-  <img height="30" src="https://img.shields.io/badge/LINKEDIN-CONNECT-0D9488?style=for-the-badge&labelColor=07121B&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/Layellie">
-  <img height="30" src="https://img.shields.io/badge/GITHUB-FOLLOW-0E7490?style=for-the-badge&labelColor=07121B&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
+  <img src="./github-metrics.svg" alt="GitHub metrics: activity and most used languages" />
 </div>
 
 <br/>
 
-<!-- ===================== CONTROL CENTER FOOTER ===================== -->
-<img width="100%" src="./assets/control-center-footer.svg" alt="Layellie Control Center, end of transmission" />
+<a href="https://layellie.dev/en/">
+  <img width="100%" src="./assets/laptop.png" alt="The 3D laptop from layellie.dev. Click to open the site." />
+</a>
