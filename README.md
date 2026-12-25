@@ -99,6 +99,8 @@ To-do list and activity tracker for Windows with natural-language quick add, a *
 
 ## Tools I use
 
+<div align="center">
+
 <table>
 <tr>
 <td><b>Languages</b></td>
@@ -117,6 +119,8 @@ To-do list and activity tracker for Windows with natural-language quick add, a *
 <td><a href="https://claude.com/claude-code">Claude Code</a>, Antigravity</td>
 </tr>
 </table>
+
+</div>
 
 ## Activity
 
