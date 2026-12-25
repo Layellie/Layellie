@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#08080a&color_dots=#ebedf0,#dfeea0,#bfd84a,#8fa91c,#5c7000
+            dist/github-snake-dark.svg?color_snake=#f3f1ec&color_dots=#18181c,#4a5a16,#7c9724,#a9ca32,#d6ff3f
 
       - name: Crop snake SVG to the contribution grid
         # snk lets the snake walk outside the grid and leaves a margin around it.

@@ -27,3 +27,13 @@ jobs:
           plugin_languages: yes
           plugin_languages_details: percentage
           plugin_languages_limit: 6
+          # layellie.dev colours
+          extras_css: |
+            .day[fill="#ebedf0"] { fill: #232328; }
+            .day[fill="#9be9a8"] { fill: #4a5a16; }
+            .day[fill="#40c463"] { fill: #7c9724; }
+            .day[fill="#30a14e"] { fill: #a9ca32; }
+            .day[fill="#216e39"] { fill: #d6ff3f; }
+            :root { background: #08080a; color: #9a9aa2; }
+            h1, h2, h3 { color: #f3f1ec !important; }
+            .field svg { fill: #d6ff3f !important; }
